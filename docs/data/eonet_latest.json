@@ -1,10 +1,37 @@
 {
   "metadata": {
-    "updated_at": "2026-12-04T15:11:47Z",
+    "updated_at": "2026-12-04T22:48:18Z",
     "source": "NASA EONET",
     "demo": false
   },
   "events": [
+    {
+      "id": "EONET_26866",
+      "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
+      "lat": 31.0263,
+      "lon": -86.753737,
+      "date": "2026-12-02T08:15:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-ALALF-000541",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_26865",
+      "title": "Prescribed Fire Ruby Springs RX, Harney, Oregon",
+      "lat": 42.936235,
+      "lon": -118.710841,
+      "date": "2026-12-01T10:16:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-ORBUD-002761",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_26867",
+      "title": "Prescribed Fire BRR FY27 Bermuda Triangle RX, Brazoria, Texas",
+      "lat": 29.156017,
+      "lon": -95.249783,
+      "date": "2026-12-01T08:58:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000438",
+      "gdacs_url": null
+    },
     {
       "id": "EONET_26791",
       "title": "Wildfire Dugger, Cleburne, Alabama",
@@ -1776,33 +1803,6 @@
       "lon": -121.9549232,
       "date": "2026-08-12T14:19:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-OR581S-000041",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22607",
-      "title": "Wildfire Sheep Pen, Las Animas, Colorado",
-      "lat": 37.075637,
-      "lon": -103.285535,
-      "date": "2026-08-12T10:18:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-COLSX-001553",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22619",
-      "title": "Wildfire Rancher fire, Oglala Lakota, South Dakota",
-      "lat": 43.3141667,
-      "lon": -102.3327778,
-      "date": "2026-08-11T23:17:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-SDPRA-000134",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22609",
-      "title": "Wildfire Post, Las Animas, Colorado",
-      "lat": 37.081944,
-      "lon": -104.421389,
-      "date": "2026-08-11T21:00:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-COLSX-001549",
       "gdacs_url": null
     }
   ]
