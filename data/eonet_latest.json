@@ -1,10 +1,46 @@
 {
   "metadata": {
-    "updated_at": "2026-12-10T09:58:21Z",
+    "updated_at": "2026-12-11T06:07:52Z",
     "source": "NASA EONET",
     "demo": false
   },
   "events": [
+    {
+      "id": "EONET_27005",
+      "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
+      "lat": 48.808126,
+      "lon": -117.531232,
+      "date": "2026-12-08T12:38:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27006",
+      "title": "Prescribed Fire BRR FY 27 Butterfly RX, Brazoria, Texas",
+      "lat": 29.15425,
+      "lon": -95.2637,
+      "date": "2026-12-07T09:39:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27008",
+      "title": "Prescribed Fire NP RX - KALISPEL MOON TS, Pend Oreille, Washington",
+      "lat": 48.44989,
+      "lon": -117.212877,
+      "date": "2026-12-03T12:56:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001072",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27009",
+      "title": "Prescribed Fire RED - Left Fork RX, Leslie, Kentucky",
+      "lat": 37.0913,
+      "lon": -83.505467,
+      "date": "2026-12-02T16:21:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-KYDBF-260340",
+      "gdacs_url": null
+    },
     {
       "id": "EONET_26866",
       "title": "Prescribed Fire CON Rock Creek 01 RX, Escambia, Alabama",
@@ -93,6 +129,15 @@
       "lon": -95.80795,
       "date": "2026-11-18T09:44:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-TXHGR-000422",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27007",
+      "title": "Prescribed Fire BBR FY 27 Hunter RX, Matagorda, Texas",
+      "lat": 28.762433,
+      "lon": -95.80795,
+      "date": "2026-11-18T09:44:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBBR-000422",
       "gdacs_url": null
     },
     {
@@ -1758,51 +1803,6 @@
       "lon": -120.830667,
       "date": "2026-08-14T15:35:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-WAOWF-260664",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22801",
-      "title": "Wildfire Snake Mountain, Pushmataha, Oklahoma",
-      "lat": 34.4830556,
-      "lon": -95.1797222,
-      "date": "2026-08-14T10:05:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-260835",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_23226",
-      "title": "Wildfire Main Trail, Chatham, Georgia",
-      "lat": 31.872544,
-      "lon": -80.988258,
-      "date": "2026-08-14T09:03:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-GAWSR-000370",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22796",
-      "title": "Wildfire Fielder Mtn, Jackson, Oregon",
-      "lat": 42.4217473,
-      "lon": -123.2067743,
-      "date": "2026-08-13T18:23:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-OR712S-030327",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22614",
-      "title": "Wildfire PLAINS, San Luis Obispo, California",
-      "lat": 35.416592,
-      "lon": -120.001456,
-      "date": "2026-08-12T15:36:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-CASLU-012768",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22802",
-      "title": "Wildfire Austin Non-Stat, Clackamas, Oregon",
-      "lat": 45.02547389,
-      "lon": -121.9549232,
-      "date": "2026-08-12T14:19:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-OR581S-000041",
       "gdacs_url": null
     }
   ]
