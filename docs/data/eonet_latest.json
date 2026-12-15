@@ -1,10 +1,28 @@
 {
   "metadata": {
-    "updated_at": "2026-12-14T14:30:08Z",
+    "updated_at": "2026-12-15T12:14:59Z",
     "source": "NASA EONET",
     "demo": false
   },
   "events": [
+    {
+      "id": "EONET_27140",
+      "title": "Wildfire Marsh 2, Yuma, Arizona",
+      "lat": 32.871133,
+      "lon": -114.455283,
+      "date": "2026-12-11T07:03:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-AZCRD-001093",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27141",
+      "title": "Prescribed Fire NP RX - KINGS LAKE TS, Pend Oreille, Washington",
+      "lat": 48.41652,
+      "lon": -117.206955,
+      "date": "2026-12-10T11:47:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001073",
+      "gdacs_url": null
+    },
     {
       "id": "EONET_27005",
       "title": "Prescribed Fire SL RX - CEDAR SMACKOUT, Pend Oreille, Washington",
@@ -12,6 +30,15 @@
       "lon": -117.531232,
       "date": "2026-12-08T12:38:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-WACOF-001077",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27142",
+      "title": "Prescribed Fire RX - Race Piles, Rio Grande, Colorado",
+      "lat": 37.509806,
+      "lon": -106.603477,
+      "date": "2026-12-08T11:07:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-CORGF-001966",
       "gdacs_url": null
     },
     {
@@ -1776,33 +1803,6 @@
       "lon": -117.67618,
       "date": "2026-08-15T17:48:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-NVCCD-030721",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22790",
-      "title": "Wildfire Burnt Canyon, Woodward, Oklahoma",
-      "lat": 36.5955556,
-      "lon": -99.2663889,
-      "date": "2026-08-15T16:00:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-OKOKS-260858",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_23221",
-      "title": "Wildfire Slough Canyon, Grand, Utah",
-      "lat": 39.3697,
-      "lon": -109.9232,
-      "date": "2026-08-15T13:51:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-UTUOA-100254",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_23216",
-      "title": "Wildfire SISI, Chelan, Washington",
-      "lat": 48.346667,
-      "lon": -120.830667,
-      "date": "2026-08-14T15:35:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-WAOWF-260664",
       "gdacs_url": null
     }
   ]
