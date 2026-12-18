@@ -1,10 +1,46 @@
 {
   "metadata": {
-    "updated_at": "2026-12-18T17:57:06Z",
+    "updated_at": "2026-12-18T22:19:24Z",
     "source": "NASA EONET",
     "demo": false
   },
   "events": [
+    {
+      "id": "EONET_27297",
+      "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
+      "lat": 29.692123,
+      "lon": -93.939825,
+      "date": "2026-12-15T16:30:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXTPR-000061",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27298",
+      "title": "Prescribed Fire TXBRR-HFR-FY26-RX-Austin Bayou, Brazoria, Texas",
+      "lat": 28.91415,
+      "lon": -95.566083,
+      "date": "2026-12-15T13:49:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000011",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27299",
+      "title": "Prescribed Fire BRR Brood Pond RX, Matagorda, Texas",
+      "lat": 28.761167,
+      "lon": -95.822778,
+      "date": "2026-12-15T13:49:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000020",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27300",
+      "title": "Prescribed Fire BRR Middle Bayou RX, Brazoria, Texas",
+      "lat": 29.098483,
+      "lon": -95.271117,
+      "date": "2026-12-15T13:48:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000040",
+      "gdacs_url": null
+    },
     {
       "id": "EONET_27140",
       "title": "Wildfire Marsh 2, Yuma, Arizona",
@@ -48,6 +84,15 @@
       "lon": -95.2637,
       "date": "2026-12-07T09:39:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-TXBRR-000444",
+      "gdacs_url": null
+    },
+    {
+      "id": "EONET_27295",
+      "title": "Prescribed Fire RX UPPER SHIRTS, Boise, Idaho",
+      "lat": 44.140261,
+      "lon": -116.191438,
+      "date": "2026-12-07T09:36:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-IDSWS-001366",
       "gdacs_url": null
     },
     {
@@ -1758,51 +1803,6 @@
       "lon": -120.774487,
       "date": "2026-08-16T15:55:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-ORLAD-260313",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22932",
-      "title": "Wildfire Jackson - Hwy 90, Jackson, Mississippi",
-      "lat": 30.4175,
-      "lon": -88.4663889,
-      "date": "2026-08-16T15:16:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-MSMSS-018314",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22800",
-      "title": "Wildfire CATO 2, Chaves, New Mexico",
-      "lat": 33.50765,
-      "lon": -103.9452,
-      "date": "2026-08-15T23:18:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-NMROD-000632",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22791",
-      "title": "Wildfire THE H1, Palm Beach, Florida",
-      "lat": 26.3688889,
-      "lon": -80.7516667,
-      "date": "2026-08-15T22:19:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-FLFLS-1800136",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22799",
-      "title": "Wildfire THE RADIO TOWER, Miami-Dade, Florida",
-      "lat": 25.7111111,
-      "lon": -80.4744444,
-      "date": "2026-08-15T22:06:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-FLFLS-1800132",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22795",
-      "title": "Wildfire Shoshone, Churchill, Nevada",
-      "lat": 39.82989,
-      "lon": -117.67618,
-      "date": "2026-08-15T17:48:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-NVCCD-030721",
       "gdacs_url": null
     }
   ]
