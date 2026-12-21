@@ -1,10 +1,19 @@
 {
   "metadata": {
-    "updated_at": "2026-12-21T10:55:29Z",
+    "updated_at": "2026-12-21T21:25:16Z",
     "source": "NASA EONET",
     "demo": false
   },
   "events": [
+    {
+      "id": "EONET_27375",
+      "title": "Prescribed Fire Rx Newton 0510, Newton, Texas",
+      "lat": 31.12416667,
+      "lon": -93.79166667,
+      "date": "2026-12-19T11:11:00Z",
+      "url": "https://irwin.doi.gov/observer/incidents/2026-TXTXS-2610510",
+      "gdacs_url": null
+    },
     {
       "id": "EONET_27297",
       "title": "Prescribed Fire TPR Texas Point RX, Jefferson, Texas",
@@ -1794,15 +1803,6 @@
       "lon": -143.0636,
       "date": "2026-08-17T15:55:00Z",
       "url": "https://irwin.doi.gov/observer/incidents/2026-AKTAS-613487",
-      "gdacs_url": null
-    },
-    {
-      "id": "EONET_22798",
-      "title": "Wildfire Picture Rock, Lake, Oregon",
-      "lat": 43.00919,
-      "lon": -120.774487,
-      "date": "2026-08-16T15:55:00Z",
-      "url": "https://irwin.doi.gov/observer/incidents/2026-ORLAD-260313",
       "gdacs_url": null
     }
   ]
