@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updated_at": "2026-12-25T14:18:36Z",
+    "updated_at": "2026-12-26T13:43:27Z",
     "method": "7-day forward detection by 2-degree cell"
   },
   "runs": [
@@ -2087,6 +2087,28 @@
         "High": {
           "cells": 88,
           "with_fire": 67
+        },
+        "Extreme": {
+          "cells": 0,
+          "with_fire": 0
+        }
+      }
+    },
+    {
+      "snapshot_date": "2026-12-19",
+      "evaluated_at": "2026-12-26T13:43:27Z",
+      "by_bucket": {
+        "Low": {
+          "cells": 2068,
+          "with_fire": 634
+        },
+        "Moderate": {
+          "cells": 1357,
+          "with_fire": 356
+        },
+        "High": {
+          "cells": 88,
+          "with_fire": 65
         },
         "Extreme": {
           "cells": 0,
