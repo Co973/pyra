@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "updated_at": "2026-12-29T15:30:17Z",
+    "updated_at": "2026-12-30T14:52:56Z",
     "source": "NASA POWER + Pyra heuristic",
     "demo": false,
-    "count": 4188
+    "count": 4263
   },
   "cells": [
     {
@@ -3179,6 +3179,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -11,
+      "risk_score": 0.55,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 15.6,
+        "humidity_pct": 21.25,
+        "wind_ms": 4.49,
+        "wind_dir": 49.6,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -45,
       "lon": -67,
       "risk_score": 0.549,
@@ -3725,6 +3738,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -9,
+      "risk_score": 0.533,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 14.49,
+        "humidity_pct": 22.85,
+        "wind_ms": 4.47,
+        "wind_dir": 43.7,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -25,
       "lon": 123,
       "risk_score": 0.532,
@@ -3878,6 +3904,19 @@
         "wind_ms": 1.51,
         "wind_dir": 62.8,
         "rain_7d_mm": 0.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -13,
+      "risk_score": 0.527,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 15.37,
+        "humidity_pct": 25.19,
+        "wind_ms": 4.34,
+        "wind_dir": 48.8,
+        "rain_7d_mm": 0.01
       }
     },
     {
@@ -4128,6 +4167,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": 3,
+      "risk_score": 0.517,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 16.81,
+        "humidity_pct": 23.81,
+        "wind_ms": 2.18,
+        "wind_dir": 50.8,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -29,
       "lon": 131,
       "risk_score": 0.516,
@@ -4163,6 +4215,19 @@
         "humidity_pct": 33.24,
         "wind_ms": 6.39,
         "wind_dir": 62.5,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -5,
+      "risk_score": 0.515,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 14.92,
+        "humidity_pct": 26.42,
+        "wind_ms": 4.2,
+        "wind_dir": 44.7,
         "rain_7d_mm": 0.0
       }
     },
@@ -4310,6 +4375,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -7,
+      "risk_score": 0.513,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 13.82,
+        "humidity_pct": 25.58,
+        "wind_ms": 4.46,
+        "wind_dir": 36.3,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -7,
       "lon": -45,
       "risk_score": 0.512,
@@ -4346,6 +4424,19 @@
         "wind_ms": 14.3,
         "wind_dir": 87.7,
         "rain_7d_mm": 6.32
+      }
+    },
+    {
+      "lat": 25,
+      "lon": 1,
+      "risk_score": 0.512,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 16.47,
+        "humidity_pct": 27.52,
+        "wind_ms": 3.46,
+        "wind_dir": 26.9,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -4908,6 +4999,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -107,
+      "risk_score": 0.5,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 18.14,
+        "humidity_pct": 28.41,
+        "wind_ms": 1.9,
+        "wind_dir": 51.2,
+        "rain_7d_mm": 0.06
+      }
+    },
+    {
       "lat": -33,
       "lon": -67,
       "risk_score": 0.499,
@@ -4995,6 +5099,19 @@
         "humidity_pct": 32.83,
         "wind_ms": 7.03,
         "wind_dir": 75.2,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -3,
+      "risk_score": 0.498,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 14.34,
+        "humidity_pct": 28.77,
+        "wind_ms": 4.2,
+        "wind_dir": 40.2,
         "rain_7d_mm": 0.0
       }
     },
@@ -5854,6 +5971,19 @@
         "wind_ms": 6.23,
         "wind_dir": 198.8,
         "rain_7d_mm": 1.91
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -1,
+      "risk_score": 0.482,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 13.87,
+        "humidity_pct": 31.25,
+        "wind_ms": 4.17,
+        "wind_dir": 24.9,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -7066,6 +7196,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -103,
+      "risk_score": 0.467,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 13.36,
+        "humidity_pct": 27.79,
+        "wind_ms": 2.06,
+        "wind_dir": 91.5,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -33,
       "lon": 113,
       "risk_score": 0.466,
@@ -7427,6 +7570,19 @@
         "wind_ms": 10.45,
         "wind_dir": 75.4,
         "rain_7d_mm": 4.93
+      }
+    },
+    {
+      "lat": 25,
+      "lon": 5,
+      "risk_score": 0.464,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 12.56,
+        "humidity_pct": 29.14,
+        "wind_ms": 2.85,
+        "wind_dir": 63.8,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -8272,6 +8428,19 @@
         "wind_ms": 5.49,
         "wind_dir": 9.8,
         "rain_7d_mm": 0.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -17,
+      "risk_score": 0.457,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 19.6,
+        "humidity_pct": 72.73,
+        "wind_ms": 9.72,
+        "wind_dir": 58.6,
+        "rain_7d_mm": 0.21
       }
     },
     {
@@ -10953,6 +11122,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -109,
+      "risk_score": 0.437,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 23.69,
+        "humidity_pct": 66.05,
+        "wind_ms": 5.49,
+        "wind_dir": 328.1,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -19,
       "lon": 153,
       "risk_score": 0.436,
@@ -11249,6 +11431,19 @@
         "wind_ms": 7.29,
         "wind_dir": 124.8,
         "rain_7d_mm": 5.12
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -113,
+      "risk_score": 0.435,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 24.09,
+        "humidity_pct": 58.34,
+        "wind_ms": 4.46,
+        "wind_dir": 351.4,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -11561,6 +11756,19 @@
         "wind_ms": 9.35,
         "wind_dir": 34.2,
         "rain_7d_mm": 2.8
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -115,
+      "risk_score": 0.433,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 23.0,
+        "humidity_pct": 63.22,
+        "wind_ms": 5.57,
+        "wind_dir": 6.9,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -11967,6 +12175,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": 7,
+      "risk_score": 0.431,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 11.0,
+        "humidity_pct": 33.08,
+        "wind_ms": 2.85,
+        "wind_dir": 111.9,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -35,
       "lon": -75,
       "risk_score": 0.43,
@@ -12188,6 +12409,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -105,
+      "risk_score": 0.43,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 10.56,
+        "humidity_pct": 30.16,
+        "wind_ms": 1.95,
+        "wind_dir": 110.7,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -27,
       "lon": -63,
       "risk_score": 0.429,
@@ -12406,6 +12640,32 @@
         "wind_ms": 10.37,
         "wind_dir": 63.9,
         "rain_7d_mm": 4.11
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -117,
+      "risk_score": 0.429,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 21.94,
+        "humidity_pct": 67.25,
+        "wind_ms": 5.95,
+        "wind_dir": 22.5,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -97,
+      "risk_score": 0.429,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 19.78,
+        "humidity_pct": 71.02,
+        "wind_ms": 7.99,
+        "wind_dir": 350.7,
+        "rain_7d_mm": 0.72
       }
     },
     {
@@ -15139,6 +15399,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -119,
+      "risk_score": 0.417,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 20.49,
+        "humidity_pct": 72.95,
+        "wind_ms": 5.97,
+        "wind_dir": 28.8,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -53,
       "lon": -63,
       "risk_score": 0.416,
@@ -15877,6 +16150,19 @@
         "wind_ms": 6.78,
         "wind_dir": 56.5,
         "rain_7d_mm": 2.18
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -95,
+      "risk_score": 0.413,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 21.41,
+        "humidity_pct": 69.22,
+        "wind_ms": 7.81,
+        "wind_dir": 352.7,
+        "rain_7d_mm": 2.87
       }
     },
     {
@@ -17050,6 +17336,32 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -159,
+      "risk_score": 0.406,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 22.11,
+        "humidity_pct": 73.44,
+        "wind_ms": 6.96,
+        "wind_dir": 34.5,
+        "rain_7d_mm": 3.05
+      }
+    },
+    {
+      "lat": 25,
+      "lon": 17,
+      "risk_score": 0.406,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 12.27,
+        "humidity_pct": 40.49,
+        "wind_ms": 2.99,
+        "wind_dir": 349.3,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -35,
       "lon": -77,
       "risk_score": 0.405,
@@ -17372,6 +17684,32 @@
         "wind_ms": 6.45,
         "wind_dir": 48.1,
         "rain_7d_mm": 2.32
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -157,
+      "risk_score": 0.405,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 22.14,
+        "humidity_pct": 72.74,
+        "wind_ms": 6.36,
+        "wind_dir": 29.8,
+        "rain_7d_mm": 2.47
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -93,
+      "risk_score": 0.405,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 22.63,
+        "humidity_pct": 69.06,
+        "wind_ms": 7.82,
+        "wind_dir": 349.8,
+        "rain_7d_mm": 4.4
       }
     },
     {
@@ -17869,6 +18207,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -99,
+      "risk_score": 0.403,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 14.41,
+        "humidity_pct": 44.42,
+        "wind_ms": 2.9,
+        "wind_dir": 346.6,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -29,
       "lon": -15,
       "risk_score": 0.402,
@@ -18074,6 +18425,19 @@
         "wind_ms": 5.2,
         "wind_dir": 193.9,
         "rain_7d_mm": 4.64
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -155,
+      "risk_score": 0.402,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 21.91,
+        "humidity_pct": 72.29,
+        "wind_ms": 5.75,
+        "wind_dir": 24.1,
+        "rain_7d_mm": 1.92
       }
     },
     {
@@ -18337,6 +18701,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -111,
+      "risk_score": 0.401,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 21.25,
+        "humidity_pct": 54.83,
+        "wind_ms": 2.33,
+        "wind_dir": 33.0,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -37,
       "lon": -45,
       "risk_score": 0.4,
@@ -18542,6 +18919,45 @@
         "wind_ms": 7.37,
         "wind_dir": 54.0,
         "rain_7d_mm": 3.81
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -147,
+      "risk_score": 0.4,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 20.46,
+        "humidity_pct": 73.69,
+        "wind_ms": 5.54,
+        "wind_dir": 349.6,
+        "rain_7d_mm": 0.86
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -67,
+      "risk_score": 0.4,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 25.43,
+        "humidity_pct": 72.29,
+        "wind_ms": 9.14,
+        "wind_dir": 94.3,
+        "rain_7d_mm": 8.03
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -15,
+      "risk_score": 0.4,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 16.87,
+        "humidity_pct": 60.25,
+        "wind_ms": 6.96,
+        "wind_dir": 46.4,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -18854,6 +19270,19 @@
         "wind_ms": 8.91,
         "wind_dir": 15.2,
         "rain_7d_mm": 9.35
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -149,
+      "risk_score": 0.398,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 20.64,
+        "humidity_pct": 74.07,
+        "wind_ms": 5.54,
+        "wind_dir": 359.7,
+        "rain_7d_mm": 1.2
       }
     },
     {
@@ -19309,6 +19738,19 @@
         "wind_ms": 6.38,
         "wind_dir": 57.6,
         "rain_7d_mm": 3.06
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -101,
+      "risk_score": 0.395,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 9.08,
+        "humidity_pct": 36.75,
+        "wind_ms": 2.16,
+        "wind_dir": 116.6,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -19793,6 +20235,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": 19,
+      "risk_score": 0.392,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 11.81,
+        "humidity_pct": 42.12,
+        "wind_ms": 2.85,
+        "wind_dir": 350.6,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -35,
       "lon": 23,
       "risk_score": 0.391,
@@ -19959,6 +20414,19 @@
         "wind_ms": 4.83,
         "wind_dir": 60.8,
         "rain_7d_mm": 0.88
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -145,
+      "risk_score": 0.391,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 20.32,
+        "humidity_pct": 73.92,
+        "wind_ms": 5.52,
+        "wind_dir": 339.5,
+        "rain_7d_mm": 1.47
       }
     },
     {
@@ -20196,6 +20664,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -63,
+      "risk_score": 0.39,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 24.81,
+        "humidity_pct": 72.32,
+        "wind_ms": 8.19,
+        "wind_dir": 84.9,
+        "rain_7d_mm": 7.38
+      }
+    },
+    {
       "lat": -35,
       "lon": 21,
       "risk_score": 0.389,
@@ -20362,6 +20843,19 @@
         "wind_ms": 2.05,
         "wind_dir": 348.0,
         "rain_7d_mm": 0.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -153,
+      "risk_score": 0.389,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 21.4,
+        "humidity_pct": 73.52,
+        "wind_ms": 5.36,
+        "wind_dir": 18.6,
+        "rain_7d_mm": 2.18
       }
     },
     {
@@ -20820,6 +21314,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -65,
+      "risk_score": 0.386,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 25.14,
+        "humidity_pct": 71.41,
+        "wind_ms": 8.59,
+        "wind_dir": 91.6,
+        "rain_7d_mm": 8.34
+      }
+    },
+    {
       "lat": -19,
       "lon": 13,
       "risk_score": 0.385,
@@ -21103,6 +21610,32 @@
         "wind_ms": 2.2,
         "wind_dir": 104.9,
         "rain_7d_mm": 0.85
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -121,
+      "risk_score": 0.384,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 18.48,
+        "humidity_pct": 79.07,
+        "wind_ms": 5.5,
+        "wind_dir": 41.7,
+        "rain_7d_mm": 0.78
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -69,
+      "risk_score": 0.384,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 25.95,
+        "humidity_pct": 73.64,
+        "wind_ms": 9.44,
+        "wind_dir": 98.3,
+        "rain_7d_mm": 10.0
       }
     },
     {
@@ -21899,6 +22432,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": 15,
+      "risk_score": 0.378,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 11.36,
+        "humidity_pct": 45.6,
+        "wind_ms": 3.34,
+        "wind_dir": 12.1,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -51,
       "lon": -67,
       "risk_score": 0.377,
@@ -22221,6 +22767,19 @@
         "wind_ms": 5.63,
         "wind_dir": 46.7,
         "rain_7d_mm": 6.96
+      }
+    },
+    {
+      "lat": 25,
+      "lon": 23,
+      "risk_score": 0.376,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 11.94,
+        "humidity_pct": 47.9,
+        "wind_ms": 3.72,
+        "wind_dir": 292.1,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -22857,6 +23416,19 @@
         "humidity_pct": 59.75,
         "wind_ms": 1.68,
         "wind_dir": 11.7,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": 11,
+      "risk_score": 0.371,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 11.04,
+        "humidity_pct": 44.01,
+        "wind_ms": 2.41,
+        "wind_dir": 48.5,
         "rain_7d_mm": 0.0
       }
     },
@@ -23563,6 +24135,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -143,
+      "risk_score": 0.366,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 20.72,
+        "humidity_pct": 74.76,
+        "wind_ms": 5.76,
+        "wind_dir": 331.7,
+        "rain_7d_mm": 4.02
+      }
+    },
+    {
       "lat": -35,
       "lon": 7,
       "risk_score": 0.365,
@@ -23638,6 +24223,19 @@
         "wind_ms": 1.56,
         "wind_dir": 133.6,
         "rain_7d_mm": 0.86
+      }
+    },
+    {
+      "lat": 25,
+      "lon": 9,
+      "risk_score": 0.365,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 8.95,
+        "humidity_pct": 45.29,
+        "wind_ms": 3.09,
+        "wind_dir": 64.5,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -24031,6 +24629,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -139,
+      "risk_score": 0.363,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 20.33,
+        "humidity_pct": 74.25,
+        "wind_ms": 3.54,
+        "wind_dir": 272.4,
+        "rain_7d_mm": 1.61
+      }
+    },
+    {
       "lat": -35,
       "lon": 39,
       "risk_score": 0.362,
@@ -24210,6 +24821,19 @@
         "wind_ms": 1.93,
         "wind_dir": 106.0,
         "rain_7d_mm": 2.81
+      }
+    },
+    {
+      "lat": 25,
+      "lon": 21,
+      "risk_score": 0.362,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 11.45,
+        "humidity_pct": 49.12,
+        "wind_ms": 3.38,
+        "wind_dir": 301.9,
+        "rain_7d_mm": 0.0
       }
     },
     {
@@ -25305,6 +25929,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -123,
+      "risk_score": 0.353,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 18.18,
+        "humidity_pct": 79.02,
+        "wind_ms": 4.83,
+        "wind_dir": 56.5,
+        "rain_7d_mm": 2.33
+      }
+    },
+    {
       "lat": -35,
       "lon": 9,
       "risk_score": 0.352,
@@ -25575,6 +26212,19 @@
         "wind_ms": 5.98,
         "wind_dir": 87.1,
         "rain_7d_mm": 5.36
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -91,
+      "risk_score": 0.351,
+      "bucket": "Moderate",
+      "weather": {
+        "temp_c": 22.19,
+        "humidity_pct": 67.83,
+        "wind_ms": 6.31,
+        "wind_dir": 351.2,
+        "rain_7d_mm": 6.77
       }
     },
     {
@@ -25874,6 +26524,19 @@
         "wind_ms": 8.53,
         "wind_dir": 70.5,
         "rain_7d_mm": 13.06
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -89,
+      "risk_score": 0.349,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 23.54,
+        "humidity_pct": 71.63,
+        "wind_ms": 7.26,
+        "wind_dir": 339.9,
+        "rain_7d_mm": 8.84
       }
     },
     {
@@ -26527,6 +27190,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -61,
+      "risk_score": 0.343,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 24.12,
+        "humidity_pct": 71.32,
+        "wind_ms": 7.69,
+        "wind_dir": 74.9,
+        "rain_7d_mm": 10.2
+      }
+    },
+    {
       "lat": -37,
       "lon": 129,
       "risk_score": 0.342,
@@ -26852,6 +27528,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -151,
+      "risk_score": 0.341,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 21.14,
+        "humidity_pct": 74.35,
+        "wind_ms": 5.36,
+        "wind_dir": 12.9,
+        "rain_7d_mm": 5.86
+      }
+    },
+    {
       "lat": -37,
       "lon": -73,
       "risk_score": 0.34,
@@ -27031,6 +27720,19 @@
         "wind_ms": 5.72,
         "wind_dir": 132.1,
         "rain_7d_mm": 9.51
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -79,
+      "risk_score": 0.34,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 24.03,
+        "humidity_pct": 86.98,
+        "wind_ms": 3.7,
+        "wind_dir": 40.7,
+        "rain_7d_mm": 6.13
       }
     },
     {
@@ -28282,6 +28984,32 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -137,
+      "risk_score": 0.331,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 20.22,
+        "humidity_pct": 71.79,
+        "wind_ms": 2.98,
+        "wind_dir": 224.9,
+        "rain_7d_mm": 3.48
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -125,
+      "risk_score": 0.331,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 18.48,
+        "humidity_pct": 75.01,
+        "wind_ms": 4.15,
+        "wind_dir": 70.2,
+        "rain_7d_mm": 3.63
+      }
+    },
+    {
       "lat": -37,
       "lon": 113,
       "risk_score": 0.33,
@@ -28763,6 +29491,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -129,
+      "risk_score": 0.328,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 18.92,
+        "humidity_pct": 71.8,
+        "wind_ms": 3.83,
+        "wind_dir": 75.4,
+        "rain_7d_mm": 3.79
+      }
+    },
+    {
       "lat": -55,
       "lon": -59,
       "risk_score": 0.327,
@@ -28877,6 +29618,19 @@
         "wind_ms": 4.56,
         "wind_dir": 61.6,
         "rain_7d_mm": 6.46
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -127,
+      "risk_score": 0.327,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 18.67,
+        "humidity_pct": 72.31,
+        "wind_ms": 4.02,
+        "wind_dir": 73.8,
+        "rain_7d_mm": 3.93
       }
     },
     {
@@ -29205,6 +29959,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": 13,
+      "risk_score": 0.324,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 9.93,
+        "humidity_pct": 52.68,
+        "wind_ms": 2.78,
+        "wind_dir": 18.8,
+        "rain_7d_mm": 0.0
+      }
+    },
+    {
       "lat": -55,
       "lon": -55,
       "risk_score": 0.323,
@@ -29358,6 +30125,19 @@
         "wind_ms": 5.02,
         "wind_dir": 85.4,
         "rain_7d_mm": 6.65
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -131,
+      "risk_score": 0.323,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 18.98,
+        "humidity_pct": 68.49,
+        "wind_ms": 3.03,
+        "wind_dir": 88.4,
+        "rain_7d_mm": 3.35
       }
     },
     {
@@ -29605,6 +30385,19 @@
         "wind_ms": 5.3,
         "wind_dir": 88.0,
         "rain_7d_mm": 11.75
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -133,
+      "risk_score": 0.321,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 19.48,
+        "humidity_pct": 66.81,
+        "wind_ms": 2.61,
+        "wind_dir": 101.1,
+        "rain_7d_mm": 3.44
       }
     },
     {
@@ -30375,6 +31168,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -135,
+      "risk_score": 0.314,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 19.85,
+        "humidity_pct": 68.33,
+        "wind_ms": 2.34,
+        "wind_dir": 158.2,
+        "rain_7d_mm": 3.98
+      }
+    },
+    {
       "lat": -17,
       "lon": 19,
       "risk_score": 0.313,
@@ -30489,6 +31295,19 @@
         "wind_ms": 8.62,
         "wind_dir": 106.3,
         "rain_7d_mm": 15.96
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -77,
+      "risk_score": 0.313,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 25.77,
+        "humidity_pct": 78.5,
+        "wind_ms": 4.31,
+        "wind_dir": 93.3,
+        "rain_7d_mm": 10.11
       }
     },
     {
@@ -31191,6 +32010,19 @@
         "wind_ms": 2.98,
         "wind_dir": 236.5,
         "rain_7d_mm": 0.22
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -141,
+      "risk_score": 0.307,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 20.8,
+        "humidity_pct": 77.56,
+        "wind_ms": 4.55,
+        "wind_dir": 317.2,
+        "rain_7d_mm": 7.47
       }
     },
     {
@@ -32975,6 +33807,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -85,
+      "risk_score": 0.295,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 24.2,
+        "humidity_pct": 78.77,
+        "wind_ms": 5.63,
+        "wind_dir": 2.2,
+        "rain_7d_mm": 11.84
+      }
+    },
+    {
       "lat": -27,
       "lon": 149,
       "risk_score": 0.294,
@@ -33167,6 +34012,19 @@
         "wind_ms": 4.55,
         "wind_dir": 176.1,
         "rain_7d_mm": 12.49
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -59,
+      "risk_score": 0.293,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 23.52,
+        "humidity_pct": 71.56,
+        "wind_ms": 7.81,
+        "wind_dir": 51.2,
+        "rain_7d_mm": 13.89
       }
     },
     {
@@ -36030,6 +36888,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -81,
+      "risk_score": 0.277,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 21.32,
+        "humidity_pct": 88.67,
+        "wind_ms": 3.14,
+        "wind_dir": 4.7,
+        "rain_7d_mm": 8.75
+      }
+    },
+    {
       "lat": -53,
       "lon": -43,
       "risk_score": 0.276,
@@ -38591,6 +39462,19 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -55,
+      "risk_score": 0.261,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 23.19,
+        "humidity_pct": 71.65,
+        "wind_ms": 9.81,
+        "wind_dir": 25.4,
+        "rain_7d_mm": 18.4
+      }
+    },
+    {
       "lat": -21,
       "lon": -39,
       "risk_score": 0.26,
@@ -38913,6 +39797,19 @@
         "wind_ms": 9.59,
         "wind_dir": 71.4,
         "rain_7d_mm": 21.81
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -53,
+      "risk_score": 0.259,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 23.15,
+        "humidity_pct": 73.57,
+        "wind_ms": 11.21,
+        "wind_dir": 15.9,
+        "rain_7d_mm": 55.34
       }
     },
     {
@@ -39407,6 +40304,19 @@
         "wind_ms": 3.19,
         "wind_dir": 310.4,
         "rain_7d_mm": 3.0
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -71,
+      "risk_score": 0.255,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 26.19,
+        "humidity_pct": 78.23,
+        "wind_ms": 9.02,
+        "wind_dir": 98.9,
+        "rain_7d_mm": 25.75
       }
     },
     {
@@ -41009,6 +41919,32 @@
       }
     },
     {
+      "lat": 25,
+      "lon": -73,
+      "risk_score": 0.242,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 25.98,
+        "humidity_pct": 80.21,
+        "wind_ms": 8.14,
+        "wind_dir": 99.6,
+        "rain_7d_mm": 29.16
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -57,
+      "risk_score": 0.242,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 23.35,
+        "humidity_pct": 72.32,
+        "wind_ms": 8.69,
+        "wind_dir": 35.6,
+        "rain_7d_mm": 18.8
+      }
+    },
+    {
       "lat": -51,
       "lon": -77,
       "risk_score": 0.241,
@@ -41292,6 +42228,19 @@
         "wind_ms": 8.21,
         "wind_dir": 354.9,
         "rain_7d_mm": 25.26
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -83,
+      "risk_score": 0.24,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 23.05,
+        "humidity_pct": 82.7,
+        "wind_ms": 4.5,
+        "wind_dir": 36.3,
+        "rain_7d_mm": 14.27
       }
     },
     {
@@ -42761,6 +43710,19 @@
         "wind_ms": 5.02,
         "wind_dir": 61.5,
         "rain_7d_mm": 24.99
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -75,
+      "risk_score": 0.227,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 26.34,
+        "humidity_pct": 78.93,
+        "wind_ms": 6.8,
+        "wind_dir": 100.2,
+        "rain_7d_mm": 28.79
       }
     },
     {
@@ -45894,6 +46856,19 @@
         "wind_ms": 2.71,
         "wind_dir": 110.6,
         "rain_7d_mm": 45.7
+      }
+    },
+    {
+      "lat": 25,
+      "lon": -87,
+      "risk_score": 0.199,
+      "bucket": "Low",
+      "weather": {
+        "temp_c": 24.27,
+        "humidity_pct": 74.9,
+        "wind_ms": 6.04,
+        "wind_dir": 340.5,
+        "rain_7d_mm": 22.05
       }
     },
     {
